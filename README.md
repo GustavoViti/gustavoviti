@@ -14,11 +14,11 @@ Crio **sistemas completos de ponta a ponta**: interface, API, banco de dados, in
 <p align="center">
   <a href="https://turbo-dealers.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/turbo-dealer-dark.svg" /><img src="assets/turbo-dealer-light.svg" width="49%" alt="Turbo Dealer — plataforma para repasses de veículos" /></picture></a>
   <a href="https://www.vititraining.com.br/landingpage/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/viti-training-dark.svg" /><img src="assets/viti-training-light.svg" width="49%" alt="Viti Training — SaaS para academias e personais" /></picture></a>
+  <a href="https://wa.me/5519995780101?text=Ol%C3%A1%20Gustavo!%20Vi%20seu%20GitHub%20e%20gostaria%20de%20ver%20uma%20demonstra%C3%A7%C3%A3o%20do%20AgroRota."><picture><source media="(prefers-color-scheme: dark)" srcset="assets/agrorota-dark.svg" /><img src="assets/agrorota-light.svg" width="49%" alt="AgroRota — CRM de campo para o agronegócio" /></picture></a>
   <a href="https://ferreira-repasse-frontend.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ferreira-repasse-dark.svg" /><img src="assets/ferreira-repasse-light.svg" width="49%" alt="Ferreira Repasse — sistema para revenda de veículos" /></picture></a>
-  <a href="https://wa.me/5519995780101?text=Ol%C3%A1%20Gustavo!%20Vi%20seu%20GitHub%20e%20gostaria%20de%20ver%20uma%20demonstra%C3%A7%C3%A3o%20do%20Vitium."><picture><source media="(prefers-color-scheme: dark)" srcset="assets/vitium-dark.svg" /><img src="assets/vitium-light.svg" width="49%" alt="Vitium — assistente de IA por voz" /></picture></a>
 </p>
 
-<p align="center"><sub>O código desses produtos é privado. Quer ver funcionando? <a href="https://wa.me/5519995780101">Me chama</a> que eu mostro.<br/>Repositórios abertos: <a href="https://github.com/GustavoViti/Nexus">Nexus</a> · <a href="https://github.com/GustavoViti/kaisen">Kaisen</a> · <a href="https://github.com/GustavoViti/Imperios-Burger-APP">Imperios Burger</a></sub></p>
+<p align="center"><sub>O código desses produtos é privado. Quer ver funcionando? <a href="https://wa.me/5519995780101">Me chama</a> que eu mostro.<br/>Projeto pessoal: <a href="https://wa.me/5519995780101?text=Ol%C3%A1%20Gustavo!%20Vi%20seu%20GitHub%20e%20gostaria%20de%20ver%20uma%20demonstra%C3%A7%C3%A3o%20do%20Vitium.">Vitium</a>, assistente de IA por voz.<br/>Repositórios abertos: <a href="https://github.com/GustavoViti/Nexus">Nexus</a> · <a href="https://github.com/GustavoViti/kaisen">Kaisen</a> · <a href="https://github.com/GustavoViti/Imperios-Burger-APP">Imperios Burger</a></sub></p>
 
 ## Como eu trabalho
 

@@ -30,20 +30,20 @@ const PROJECTS = [
     tags: ['PWA', 'Node.js', 'PostgreSQL', 'Multi-tenant'],
   },
   {
+    file: 'agrorota', mono: 'AR',
+    label: 'PRODUTO PRÓPRIO · AGRONEGÓCIO',
+    name: 'AgroRota',
+    sub: 'CRM de campo para o agronegócio',
+    desc: 'Agenda de visitas, pedidos por etapa e a planilha da semana pronta. Funciona sem sinal na fazenda e sincroniza depois.',
+    tags: ['Flutter', 'Node.js', 'PostgreSQL', 'Offline-first'],
+  },
+  {
     file: 'ferreira-repasse', mono: 'FR',
     label: 'SOB MEDIDA · REVENDA DE VEÍCULOS',
     name: 'Ferreira Repasse',
     sub: 'Sistema para revenda de veículos',
     desc: 'Site pronto para o Google, cadastro pelo celular, anúncio gerado a partir da foto do carro e controle de vendas com troca.',
     tags: ['PWA', 'Node.js', 'MariaDB', 'Docker'],
-  },
-  {
-    file: 'vitium', mono: 'VI',
-    label: 'PROJETO PESSOAL · IA POR VOZ',
-    name: 'Vitium',
-    sub: 'Assistente de IA por voz',
-    desc: 'Transcreve a fala no próprio computador, executa tarefas com o Claude Code e guarda o que aprende numa memória de longo prazo.',
-    tags: ['Electron', 'React', 'Whisper', 'Claude Code'],
   },
 ];
 
@@ -227,7 +227,7 @@ function terminal() {
     { out: [['→ ', D.accent], ['SaaS multi-tenant com dados isolados por cliente', D.body]] },
     { out: [['→ ', D.accent], ['automações com IA integradas ao WhatsApp', D.body]] },
     { cmd: 'ls produtos/' },
-    { out: [['turbo-dealer/   viti-training/   ferreira-repasse/   vitium/', D.soft]] },
+    { out: [['turbo-dealer/   viti-training/   agrorota/   ferreira-repasse/', D.soft]] },
     { cmd: './orcamento --status' },
     { out: [['● ', GREEN], ['agenda aberta', GREEN, 700], ['  ·  me chama no WhatsApp', D.muted]] },
   ];
